@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AquaMart</title>
+  <link rel="stylesheet" href="i.css">
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>💧 AquaMart</h1>
+    <p>Premium Water Brands – Delivered Fresh</p>
+  </div>
+  <nav>
+    <a onclick="scrollTo(0,0)">Home</a>
+    <a onclick="toggleCart()">🛒 Cart (<span id="cart-count">0</span>)</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>Shudh Paani, Behtar Zindagi</h2>
+  <p>India ke best water brands ek jagah pe</p>
+  <button onclick="document.querySelector('.products').scrollIntoView({behavior:'smooth'})">Abhi Kharido</button>
+</div>
+
+<div class="filter-bar">
+  <span>Filter:</span>
+  <button class="filter-btn active" onclick="filterProducts('all', this)">Sab</button>
+  <button class="filter-btn" onclick="filterProducts('natural', this)">Natural</button>
+  <button class="filter-btn" onclick="filterProducts('mineral', this)">Mineral</button>
+  <button class="filter-btn" onclick="filterProducts('sparkling', this)">Sparkling</button>
+  <button class="filter-btn" onclick="filterProducts('alkaline', this)">Alkaline</button>
+</div>
+
+<h2 class="section-title">🌊 Hamare Water Brands</h2>
+<div class="products" id="product-grid"></div>
+
+<div class="cart-section" id="cart-section">
+  <h2>🛒 Aapka Cart</h2>
+  <div id="cart-items"></div>
+  <div class="cart-total" id="cart-total"></div>
+  <button class="checkout-btn" onclick="checkout()">Checkout ✓</button>
+</div>
+
+<footer>© 2024 AquaMart | Pani piyo, swasth raho 💧</footer>
+<div class="toast" id="toast"></div>
+
+<script src="k.js"></script>
+</body>
+</html>
